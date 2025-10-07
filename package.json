@@ -1,0 +1,25 @@
+{
+  "name": "allurereporting",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test",
+    "report": "npx allure generate allure-results --clean -o allure-report",
+    "openreport": "npx allure open allure-report",
+    "pdfreport": "node scripts/generate-pdf-report.js",
+    "fullreport": "npm run test && npm run report && npm run pdfreport"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.7.0",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.4.1",
+    "open": "^10.2.0",
+    "puppeteer": "^24.23.0"
+  }
+}
